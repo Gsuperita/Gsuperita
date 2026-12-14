@@ -16,21 +16,26 @@ Look up a gene across four lists in Table S8 and trace each match to its origina
 ## 医学信息与公众认知 · Health communication
 
 - **[微信医学信息服务 · Medical information on WeChat](https://github.com/Gsuperita/Gsuperita/blob/main/wechat-medical-information.md)**  
-  医生如何看待药企提供的医学信息？一项定性研究。  
-  A qualitative study of how physicians view information shared by pharmaceutical companies.
+  从 30 家药企中选取 6 家，比较其微信平台提供的服务。  
+  Six case studies of pharmaceutical services on WeChat.  
+  [全文 · PDF](https://github.com/Gsuperita/Gsuperita/blob/main/wechat-jmir.pdf) · [附录 1–7 · ZIP](https://github.com/Gsuperita/Gsuperita/blob/main/wechat-appendices.zip)
 - **[药膳认知调查 · Medicinal cuisine survey](https://github.com/Gsuperita/Gsuperita/blob/main/cpu-gourmet.md)**  
   从家乡饮食故事出发，通过 611 份有效问卷了解人们如何定义药膳。  
-  A survey of 611 respondents exploring what counts as medicinal cuisine.
+  A survey of 611 respondents exploring what counts as medicinal cuisine.  
+  [调查报告 · PDF](https://github.com/Gsuperita/Gsuperita/blob/main/cpu-gourmet-survey.pdf)
 
 ## 临床与人群研究 · Clinical and population studies
 
 - **[大中华区脂肪性肝炎 · NASH in Greater China](https://github.com/Gsuperita/Gsuperita/blob/main/nash-greater-china.md)**  
   非酒精性脂肪性肝炎的流行病学与疾病负担系统综述。  
-  A systematic review of the epidemiology and burden of nonalcoholic steatohepatitis.
+  A systematic review of the epidemiology and burden of nonalcoholic steatohepatitis.  
+  [附图与附表 · Springer DOCX](https://static-content.springer.com/esm/art%3A10.1007%2Fs12072-021-10286-4/MediaObjects/12072_2021_10286_MOESM1_ESM.docx)
 - **[婴幼儿血管瘤 · Infantile hemangiomas](https://github.com/Gsuperita/Gsuperita/blob/main/infantile-hemangioma-care.md)**  
   回顾诊疗记录，梳理治疗方式与随访结局。  
-  A retrospective study of treatment patterns and outcomes in children.
+  A retrospective study of treatment patterns and outcomes in children.  
+  [全文 · PDF](https://github.com/Gsuperita/Gsuperita/blob/main/hemangioma-sage.pdf) · [附表 1–4 · DOCX](https://github.com/Gsuperita/Gsuperita/blob/main/hemangioma-appendix.docx)
 
 ## 相关研究 · Related studies
 
 [肝癌干细胞 · Single-cell omics](https://github.com/Gsuperita/Gsuperita/blob/main/hcc-single-cell.md) · [晚期肝癌治疗路径 · PD-1 treatment pathways](https://github.com/Gsuperita/Gsuperita/blob/main/hcc-pd1-care-pathways.md)
+
