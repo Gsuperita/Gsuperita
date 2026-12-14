@@ -1,13 +1,20 @@
-# 大中华区的脂肪性肝炎负担如何比较？
+# 大中华区非酒精性脂肪性肝炎的疾病负担
+NASH burden in Greater China
 
-非酒精性脂肪性肝炎系统综述 · 2022 · 葛瑛（共同第一作者）
+*Hepatology International* · 2022 · 共同第一作者 · Co-first author
 
-## 论文
+我们系统回顾了大中华区非酒精性脂肪性肝炎的流行病学与疾病负担研究。
+
+We systematically reviewed the epidemiology and burden of nonalcoholic steatohepatitis (NASH) in Greater China.
+
+## 我想继续追问 · A question I’d like to explore
+
+把社区调查和医院研究分开看，疾病负担的估计会怎样变化？
+
+How do burden estimates change when we separate community surveys from hospital studies?
+
+## 论文 · Publication
 
 [Epidemiology and Disease Burden of Non-alcoholic Steatohepatitis in Greater China: A Systematic Review](https://doi.org/10.1007/s12072-021-10286-4)
 
-## 延伸问题
-
-把社区样本和医院样本分开后，哪些估计还可以比较？
-
-[← All projects](./README.md)
+[← 全部研究 · All projects](./README.md)
