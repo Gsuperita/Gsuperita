@@ -1,55 +1,36 @@
-# Ying (Rita) Ge · 葛瑛
+# 早期肝癌多组学 · Early liver cancer multi-omics
 
-**第一作者 3 篇 · 共同第一作者 2 篇**  
-3 first-author and 2 co-first-author publications
+在乙肝相关早期肝癌中，蛋白质组和转录组揭示了哪些分子亚型？从队列特征到分型的敏感性分析，可以沿着补充图表查看证据。
 
-我研究肝癌的分子差异，也关注医生如何获取医学信息。最近我一直在思考，同样是早期肝癌，哪些差异是临床分期看不出来的？
+Explore molecular subtypes of early HBV-related liver cancer across proteomic and transcriptomic datasets. The project guide maps each analysis to its supporting figures and tables.
 
-I study molecular differences in liver cancer and how physicians find medical information. One question keeps drawing me back to early liver cancer. What does clinical staging miss?
+[图表导读 · Project guide](https://github.com/Gsuperita/Gsuperita/blob/main/early-hcc-multiomics.md) · [补充图 · Figures](https://github.com/Gsuperita/Gsuperita/blob/main/pr5c00828_si_001.pdf) · [数据表 · Tables S1–S9 ↗](https://doi.org/10.1021/acs.jproteome.5c00828.s002)
 
-## 第一作者 · First-author publications
+### 关键基因索引 · Hub gene index
 
-### [早期肝癌的分子分型](https://github.com/Gsuperita/Gsuperita/blob/main/early-hcc-multiomics.md) · Molecular subtypes of early liver cancer
+按基因名查找表 S8 中的 714 条记录。每条记录保留原始列名和行号，方便回查。  
+Look up a gene across four lists in Table S8 and trace each match to its original column and row.
 
-2025 · *Journal of Proteome Research*
+[查看索引 · Browse TSV](https://github.com/Gsuperita/Gsuperita/blob/main/hub-genes.tsv) · [生成脚本 · Python](https://github.com/Gsuperita/Gsuperita/blob/main/build_index.py)
 
-结合蛋白质组与转录组数据，研究乙肝相关早期肝癌的分子亚型和候选标志物。  
-We integrated proteomic and transcriptomic data to identify molecular subtypes and candidate biomarkers in early HBV-related liver cancer.
+## 医学信息与公众认知 · Health communication
 
-### [医生如何使用微信获取医学信息](https://github.com/Gsuperita/Gsuperita/blob/main/wechat-medical-information.md) · How physicians use WeChat for medical information
+- **[微信医学信息服务 · Medical information on WeChat](https://github.com/Gsuperita/Gsuperita/blob/main/wechat-medical-information.md)**  
+  医生如何看待药企提供的医学信息？一项定性研究。  
+  A qualitative study of how physicians view information shared by pharmaceutical companies.
+- **[药膳认知调查 · Medicinal cuisine survey](https://github.com/Gsuperita/Gsuperita/blob/main/cpu-gourmet.md)**  
+  从家乡饮食故事出发，通过 611 份有效问卷了解人们如何定义药膳。  
+  A survey of 611 respondents exploring what counts as medicinal cuisine.
 
-2023 · *Journal of Medical Internet Research*
+## 临床与人群研究 · Clinical and population studies
 
-通过定性研究，了解医生如何看待药企在微信上提供的医学信息。  
-We explored physicians’ perspectives on medical information provided by pharmaceutical companies via WeChat.
+- **[大中华区脂肪性肝炎 · NASH in Greater China](https://github.com/Gsuperita/Gsuperita/blob/main/nash-greater-china.md)**  
+  非酒精性脂肪性肝炎的流行病学与疾病负担系统综述。  
+  A systematic review of the epidemiology and burden of nonalcoholic steatohepatitis.
+- **[婴幼儿血管瘤 · Infantile hemangiomas](https://github.com/Gsuperita/Gsuperita/blob/main/infantile-hemangioma-care.md)**  
+  回顾诊疗记录，梳理治疗方式与随访结局。  
+  A retrospective study of treatment patterns and outcomes in children.
 
-### [从家乡餐桌到药膳认知调查](https://github.com/Gsuperita/Gsuperita/blob/main/cpu-gourmet.md) · What counts as medicinal cuisine?
+## 相关研究 · Related studies
 
-2017 · *中国保健营养*
-
-从家乡的药膳故事出发，用 611 份有效问卷了解公众如何理解药膳。  
-Stories from our hometowns inspired a survey of how people understand medicinal cuisine, with 611 valid responses.
-
-## 共同第一作者 · Co-first-author publications
-
-### [大中华区非酒精性脂肪性肝炎的疾病负担](https://github.com/Gsuperita/Gsuperita/blob/main/nash-greater-china.md) · NASH burden in Greater China
-
-2022 · *Hepatology International*
-
-系统回顾大中华区非酒精性脂肪性肝炎的流行病学与疾病负担。  
-We systematically reviewed the epidemiology and burden of nonalcoholic steatohepatitis in Greater China.
-
-### [婴幼儿血管瘤的治疗与随访](https://github.com/Gsuperita/Gsuperita/blob/main/infantile-hemangioma-care.md) · Infantile hemangioma care
-
-2021 · *SAGE Open Medicine*
-
-回顾患儿的诊疗记录，梳理不同治疗方式与临床结局。  
-We reviewed clinical records to describe treatment patterns and outcomes in children with infantile hemangiomas.
-
-## 合作研究 · Other collaborations
-
-**[单细胞视角下的肝癌干细胞](https://github.com/Gsuperita/Gsuperita/blob/main/hcc-single-cell.md)** · Liver cancer stem cells at single-cell resolution  
-2026 · *Cancer Genomics & Proteomics* · 第三作者 · Third author
-
-**[晚期肝癌的治疗路径](https://github.com/Gsuperita/Gsuperita/blob/main/hcc-pd1-care-pathways.md)** · Treatment pathways in advanced liver cancer  
-2024 · *International Immunopharmacology* · 第二作者 · Second author
+[肝癌干细胞 · Single-cell omics](https://github.com/Gsuperita/Gsuperita/blob/main/hcc-single-cell.md) · [晚期肝癌治疗路径 · PD-1 treatment pathways](https://github.com/Gsuperita/Gsuperita/blob/main/hcc-pd1-care-pathways.md)
